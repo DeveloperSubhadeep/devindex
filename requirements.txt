@@ -1,12 +1,12 @@
 pyrofork==2.3.45
-# tgcrypto                                 
+tgcrypto                                 
 pymongo[srv]==4.11.1
 motor==3.7.0
 marshmallow==3.26.1
 umongo
 requests
 bs4
-# git+https://github.com/Joelkb/cinemagoer
+git+https://github.com/Joelkb/cinemagoer
 shortzy
 datetime
 pytz
@@ -21,7 +21,7 @@ Wikipedia
 python-dotenv==0.21.1
 speedtest
 humanize==4.6.0
-# Pillow==9.4.0
+Pillow==9.4.0
 psutil==5.9.4
 numpy
 wheel
@@ -45,6 +45,6 @@ fuzzywuzzy
 python-Levenshtein
 
 # Additional Tools
-googletrans==3.1.0a0
-telegraph==2.2.0
-gTTS==2.3.1
+#googletrans==3.1.0a0
+#telegraph==2.2.0
+#gTTS==2.3.1
